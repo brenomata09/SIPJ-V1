@@ -1,0 +1,4 @@
+A imagem dashboard_sipj_v1.png deve ser colocada nesta pasta quando estiver disponivel.
+Nesta entrega, o dashboard foi construido seguindo a referencia visual descrita no pedido:
+tema escuro institucional, menu lateral, identidade SIPJ-V1, cards, blocos de entrada,
+texto-base, botoes de pecas e indicacao de ambiente local/seguro.

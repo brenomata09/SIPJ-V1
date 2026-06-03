@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SIPJ-V1 | Painel de Analise e Producao Juridico-Policial</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="shield">
+          <span>PC</span>
+          <strong>SIPJ</strong>
+        </div>
+        <div>
+          <h1>SIPJ-V1</h1>
+          <p>Sistema Inteligente de Producao Juridico-Policial</p>
+        </div>
+      </div>
+
+      <nav class="menu">
+        <a class="active" href="#painel"><span>01</span>Painel</a>
+        <a href="#ocorrencias"><span>02</span>Entradas</a>
+        <a href="#processamentos"><span>03</span>Processamento</a>
+        <a href="#pecas"><span>04</span>Pecas</a>
+        <a href="#configuracoes"><span>05</span>Configuracoes e Prompts</a>
+      </nav>
+
+      <div class="unit-box">
+        <small>Unidade</small>
+        <strong>Central de Flagrantes II</strong>
+        <span>PCDF</span>
+      </div>
+      <button class="exit-button">Sair do Sistema</button>
+    </aside>
+
+    <main class="shell" id="painel">
+      <header class="topbar">
+        <div>
+          <h2>Painel de Analise e Producao Juridico-Policial</h2>
+          <p>Copie os textos dos materiais, analise em conjunto e gere as pecas.</p>
+        </div>
+        <div class="top-actions">
+          <div class="user-card">
+            <div class="avatar">DB</div>
+            <div>
+              <strong>Delegado Breno</strong>
+              <small>Central de Flagrantes II</small>
+              <small>PCDF</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="layout">
+        <section class="work-column">
+          <section class="stage-card" id="ocorrencias">
+            <div class="stage-title">
+              <span class="step">1</span>
+              <div>
+                <h3>Entrada da Ocorrencia e Anexos</h3>
+              </div>
+            </div>
+
+            <div class="file-grid">
+              <article class="file-card red" data-drop-target="ocorrenciaPdf">
+                <label class="file-head">
+                  <input id="ocorrenciaPdf" type="file" accept="application/pdf" />
+                  <span class="file-icon">PDF</span>
+                  <span>
+                    <strong>Ocorrencia</strong>
+                    <small id="ocorrenciaPdfStatus">PDF com texto selecionavel ou texto colado</small>
+                    <b class="select-file">Selecionar PDF</b>
+                  </span>
+                </label>
+                <textarea id="ocorrenciaTexto" placeholder="Cole aqui o texto da ocorrencia..."></textarea>
+              </article>
+              <article class="file-card green" data-drop-target="depoimentoMidia">
+                <label class="file-head">
+                  <input id="depoimentoMidia" type="file" accept="audio/*,video/*" />
+                  <span class="file-icon">AV</span>
+                  <span>
+                    <strong>Audio / Video / Texto</strong>
+                    <small id="depoimentoMidiaStatus">Midia ou transcricao colada</small>
+                    <b class="select-file">Selecionar midia</b>
+                  </span>
+                </label>
+                <textarea id="depoimentoTexto" placeholder="Cole aqui depoimentos ou oitivas..."></textarea>
+              </article>
+              <article class="file-card gold" data-drop-target="antecedentesPdf">
+                <label class="file-head">
+                  <input id="antecedentesPdf" type="file" accept="application/pdf" />
+                  <span class="file-icon">ANT</span>
+                  <span>
+                    <strong>Antecedentes Criminais</strong>
+                    <small id="antecedentesPdfStatus">PDF ou texto colado</small>
+                    <b class="select-file">Selecionar PDF</b>
+                  </span>
+                </label>
+                <textarea id="antecedentesTexto" placeholder="Cole aqui os antecedentes..."></textarea>
+              </article>
+              <article class="file-card blue" data-drop-target="anexos">
+                <label class="file-head">
+                  <input id="anexos" type="file" multiple />
+                  <span class="file-icon">ANX</span>
+                  <span>
+                    <strong>Anexos Diversos</strong>
+                    <small id="anexosLista">Nenhum anexo selecionado</small>
+                    <b class="select-file">Selecionar anexos</b>
+                  </span>
+                </label>
+                <div class="attachment-note">Imagens, prints, laudos, relatorios e documentos complementares para processamento futuro.</div>
+              </article>
+            </div>
+          </section>
+
+          <section class="stage-card" id="processamentos">
+            <div class="stage-title with-action">
+              <div class="title-row">
+                <span class="step">2</span>
+                <div>
+                  <h3>Processamento por Agentes de IA</h3>
+                </div>
+              </div>
+              <button id="analisar">Iniciar / Reiniciar Processamento</button>
+            </div>
+
+            <div class="agent-flow" id="agentes">
+              <article><strong>Etapa 1</strong><span>Leitura dos Materiais</span><small>0%</small></article>
+              <article><strong>Etapa 2</strong><span>Transcricao de Oitivas</span><small>0%</small></article>
+              <article><strong>Etapa 3</strong><span>Analise Juridica Conjunta / Tipificacao Penal</span><small>0%</small></article>
+            </div>
+          </section>
+
+          <section class="stage-card" id="texto-base">
+            <div class="stage-title with-action">
+              <div class="title-row">
+                <span class="step">3</span>
+                <div>
+                  <h3>Texto Consolidado para Analise</h3>
+                  <p>Reune os textos copiados da ocorrencia, oitivas, antecedentes e observacoes.</p>
+                </div>
+              </div>
+              <button id="montarTextoBase">Consolidar Textos</button>
+            </div>
+            <textarea id="observacoes" class="observations" placeholder="Observacoes do delegado e instrucoes adicionais..."></textarea>
+            <pre id="textoBaseSaida">O texto consolidado aparecera aqui apos a leitura/copia dos materiais.</pre>
+          </section>
+
+          <section class="stage-card" id="pecas">
+            <div class="stage-title">
+              <span class="step">4</span>
+              <div>
+                <h3>Pecas a Serem Geradas</h3>
+                <p>O SIPJ prepara o texto para copiar e colar no sistema oficial da PCDF.</p>
+              </div>
+            </div>
+
+            <div class="piece-grid">
+              <article><strong>Despacho Ordinatorio</strong><button data-piece="Despacho Ordinatorio">Gerar</button></article>
+              <article><strong>Relatorio Final</strong><button data-piece="Relatorio Final">Gerar</button></article>
+              <article><strong>Representacao Preventiva</strong><button data-piece="Representacao">Gerar</button></article>
+              <article><strong>Deliberacao do Delegado Historico</strong><button data-piece="Deliberacao do Delegado Historico">Gerar</button></article>
+              <article><strong>Checklist de Pendencias</strong><button data-piece="Checklist">Gerar</button></article>
+            </div>
+          </section>
+        </section>
+
+        <aside class="right-rail" id="configuracoes">
+          <section class="info-card">
+            <h3>Dados do Procedimento</h3>
+            <div class="procedure-fields">
+              <label>
+                <span>Numero do IP</span>
+                <input id="numeroIp" type="text" placeholder="Preencher manualmente" />
+              </label>
+              <label>
+                <span>DP / Delegacia</span>
+                <input id="delegacia" type="text" placeholder="Ex.: DEAM II" />
+              </label>
+            </div>
+          </section>
+
+          <section class="info-card">
+            <h3>Tipificacao Penal</h3>
+            <textarea class="analysis-editor" id="analiseJuridicaSaida" placeholder="A Etapa 3 preenchera aqui a tipificacao penal resultante do prompt. O texto pode ser editado pelo delegado."></textarea>
+            <label class="ai-consult">
+              <span>Consultar IA sobre a analise</span>
+              <textarea id="consultaIa" placeholder="Ex.: ha elementos para indiciamento? ha qualificadora? cabe representacao?"></textarea>
+            </label>
+            <button class="secondary full" id="consultarIa">Consultar IA</button>
+          </section>
+
+          <section class="info-card result-card">
+            <div class="result-heading">
+              <h3>Peca Gerada</h3>
+              <button class="icon-button" id="copiarPeca" title="Copiar peca gerada" aria-label="Copiar peca gerada">
+                <span class="copy-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+            <textarea id="resultado" placeholder="A peca gerada aparecera aqui para revisao, edicao e copia ao sistema oficial da PCDF."></textarea>
+          </section>
+        </aside>
+      </div>
+
+      <footer>
+        Ambiente local de apoio a confeccao textual. A exportacao/copia final e assinatura ocorrem no sistema oficial da PCDF | 127.0.0.1:8000
+        <span id="backendStatus">Verificando backend...</span>
+      </footer>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

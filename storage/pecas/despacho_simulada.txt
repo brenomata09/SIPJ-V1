@@ -1,0 +1,240 @@
+[DESPACHO - SIMULACAO]
+
+Funcionalidade reservada para integracao futura de IA e modelos juridico-policiais.
+
+Texto-base utilizado como fonte:
+
+[OCORRENCIA]
+[PAGINA 1]
+GOVERNO DO DISTRITO FEDERAL
+POLÍCIA CIVIL DO DISTRITO FEDERAL
+COMUNICAÇÃO DE OCORRÊNCIA POLICIAL
+DELEGACIA ESPECIAL DE ATENDIMENTO A MULHER II
+QNM 02, AE, Conjunto G/H -Ceilândia/DF - CEILÂNDIA/DF - CEP:72.210-020 Email:
+deam2-saa@pcdf.df.gov.br
+Ocorrência Nº:    2.187/2026-0 Protocolo Nº: 2075048/2026
+IDENTIFICAÇÃO                                                * * *   F L A G R A N T E   * * *
+Tipo DP APURAÇÃO
+CRIMINAL DELEGACIA ESPECIAL DE ATENDIMENTO A MULHER II
+QNM 02, AE, CONJUNTO G/H -CEILÂNDIA/DF - CEILÂNDIA
+DADOS BÁSICOS
+Natureza da Ocorrência: INJURIA,
+ AMEACA, LESÃO CORPORAL - VIOLÊNCIA DOMÉSTICA, LEI MARIA DA PENHA
+(Lei 11.340/06).
+Data da Comunicação: 31/05/2026 às 21:32    Origem da Comunicação: PÚBLICO
+Data do Fato:                   31/05/2026 às 21:00 (Domingo)
+Endereço do Fato: Não informado, SETOR SOL NASCENTE, CHÁCARA DAS ACÁCIAS, CONJ. C, LOTE
+07. .
+Cidade / UF: SOL NASCENTE/POR DO SOL / DISTRITO FEDERAL
+Praticado por menor: Não
+Local Periciado: Não
+Motivação: POR CONDIÇÃO DO SEXO FEMININO
+DADOS DOS PROCEDIMENTOS GERADOS
+INQUÉRITO POLICIAL 1825/2026 -  DEAMII
+UNIDADE MÓVEL DE ATENDIMENTO À OCORRÊNCIA
+Órgão Prefixo-VTR Responsável Matrícula Unidade/Cia
+PMDF 4623 SARGENTO DEIVID PEREIRA 733234/3 10º BPM
+ 
+CONDIÇÕES LOCAIS - CRIMINAL
+Tipo Local: CASA Descrição Local: RESIDÊNCIA
+Objeto/Meio Empregado: VIOLÊNCIA FÍSICA,AMEAÇA,AGRESSÃO MORAL.
+ 
+PESSOAS ENVOLVIDAS
+Nome: DEIVID DA SILVA PEREIRA
+Envolvimento: CONDUTOR FLAGRANTE.
+Nacionalidade: BRASILEIRA
+Data de Nascimento: 30/11/1985
+Idade: 40 anos.
+Sexo: Masculino.
+Outros Documentos: MATRICULA 
+Profissão: Policial Militar
+Órgão/Empresa: PMDF 
+Cargo/Função: SARGENTO 
+Endereço Comercial: 10º BPM 
+Complemento: CEILÂNDIA
+Gravidade das Lesões: Ignorada
+CARACTERÍSTICAS FÍSICAS
+Raça/Cor: NÃO INFORMADO
+ 
+Nome: JONAS MUNIZ MARTINS DA SILVA
+Envolvimento: TESTEMUNHA.
+Pai: MANOEL MARTINS DA SILVA
+Impresso Domingo, 31/5/2026 às 22:16                          www.pcdf.df.gov.br Brasília - Patrimônio Cultural da Humanidade
+Página: 1/4
+
+[PAGINA 2]
+GOVERNO DO DISTRITO FEDERAL
+POLÍCIA CIVIL DO DISTRITO FEDERAL
+COMUNICAÇÃO DE OCORRÊNCIA POLICIAL
+DELEGACIA ESPECIAL DE ATENDIMENTO A MULHER II
+QNM 02, AE, Conjunto G/H -Ceilândia/DF - CEILÂNDIA/DF - CEP:72.210-020 Email:
+deam2-saa@pcdf.df.gov.br
+Ocorrência Nº:    2.187/2026-0 Protocolo Nº: 2075048/2026
+Mãe: MARIA DAS DORES SILVA MUNIZ
+Nacionalidade: BRASILEIRA               Naturalidade: BACABAL / MA
+Data de Nascimento: 03/06/1998
+Idade: 27 anos.
+Sexo: Masculino.
+Identidade: 3589271                 Órgão Expedidor/UF: SSP / DF
+Estado Civil: SOLTEIRO(A)
+Profissão: Desempregado
+Cargo/Função: .
+Endereço Residencial: SETOR SOL NASCENTE, CHÁCARA DAS ACÁCIAS, CONJ. C, LOTE 07. - SOL
+NASCENTE/POR DO SOL 
+Estado: DISTRITO FEDERAL
+Email: pretinhsilva006@gmail.com
+CPF: 067.586.521-22
+Gravidade das Lesões: Ignorada
+CARACTERÍSTICAS FÍSICAS
+Raça/Cor: NÃO INFORMADO
+ 
+Nome: MARIA DAS DORES SILVA MUNIZ
+Envolvimento: VITIMA.
+Mãe: MARIA DA PIEDADE SILVA MUNIZ
+Nacionalidade: BRASILEIRA               Naturalidade: BACABAL / MA
+Data de Nascimento: 02/06/1965
+Idade: 60 anos.
+Sexo: Feminino.
+Identidade: 1337065                 Órgão Expedidor/UF: SSP / DF
+Estado Civil: SOLTEIRO(A)
+Profissão: Aposentado
+Cargo/Função: APOSENTADA 
+Endereço Residencial: SETOR SOL NASCENTE, CHÁCARA DAS ACÁCIAS, CONJ. C, LOTE 07. - SOL
+NASCENTE/POR DO SOL 
+Estado: DISTRITO FEDERAL
+CPF: 367.902.813-04
+Gravidade das Lesões: Ferido
+CARACTERÍSTICAS FÍSICAS
+Raça/Cor: NÃO INFORMADO
+ 
+Nome: JOÃO MARCOS SILVA MUNIZ
+Envolvimento: AUTORIA CONHECIDA.
+Pai: NÃO DECLARADO
+Mãe: MARIA DAS DORES SILVA MUNIZ
+Nacionalidade: BRASILEIRA               Naturalidade: BRASÍLIA / DF
+Data de Nascimento: 15/08/1993
+Idade: 32 anos.
+Sexo: Masculino.
+Identidade: 2884772                 Órgão Expedidor/UF: SSP / DF
+Impresso Domingo, 31/5/2026 às 22:16                          www.pcdf.df.gov.br Brasília - Patrimônio Cultural da Humanidade
+Página: 2/4
+
+[PAGINA 3]
+GOVERNO DO DISTRITO FEDERAL
+POLÍCIA CIVIL DO DISTRITO FEDERAL
+COMUNICAÇÃO DE OCORRÊNCIA POLICIAL
+DELEGACIA ESPECIAL DE ATENDIMENTO A MULHER II
+QNM 02, AE, Conjunto G/H -Ceilândia/DF - CEILÂNDIA/DF - CEP:72.210-020 Email:
+deam2-saa@pcdf.df.gov.br
+Ocorrência Nº:    2.187/2026-0 Protocolo Nº: 2075048/2026
+Profissão: Desempregado
+Cargo/Função: .
+Endereço Residencial: SETOR SOL NASCENTE, CHÁCARA DAS ACÁCIAS, CONJ. C, LOTE 07. - SOL
+NASCENTE/POR DO SOL 
+Estado: DISTRITO FEDERAL
+CPF: 039.554.281-25
+Gravidade das Lesões: Ileso
+CARACTERÍSTICAS FÍSICAS
+Raça/Cor: NÃO INFORMADO
+ 
+ 
+HISTÓRICO 
+INQUÉRITO POLICIAL: IP Nº 1825/2026 - DEAM II
+DATA DE INSTAURAÇÃO: 31/05/2026
+INDICIADO(S): JOÃO MARCOS SILVA MUNIZ
+VÍTIMA(S): MARIA DAS DORES SILVA MUNIZ 
+I - DOS FATOS: Compareceu nesta Delegacia Especializada a Guarnição da Policia Militar conduzindo os
+envolvidos qualificados em campo próprio. Após análise da versão das partes foi lavrado o Auto de Prisão em
+Flagrante.
+II - DAS PROVAS: O Policial Militar condutor, a testemunha e a vítima foram ouvidos em termos próprios. O
+autor após ser cientificado de seu direito constitucional, manifestou interesse em ficar em silêncio.
+DAS PROVIDÊNCIAS:
+01. A Nota de Culpa foi devidamente entregue ao autuado dentro do prazo legal;
+02. Houve a devida comunicação da prisão em flagrante delito ao Poder Judiciário, Ministério Público com
+atribuição para oficiar no feito e Defensoria Pública;
+03. A vítima representou e requereu em desfavor do autor e foi ouvida formalmente;
+04. Em atenção a Norma de Serviço nº. 07, de 20 de março de 2020/CGP/PCDF, consigna-se: O autuado
+aparentemente se encontra em bom estado de saúde, assim como não se queixou, não aparentou ter sintomas
+típicos da Covid-19 e nega exposição a fatores de risco, como viagens, contato com pessoas contaminadas ou
+suspeitas, entre outros;
+05. A folha de Antecedentes Criminais do autuado foi juntada ao presente;
+06. Cópia do Prontuário Civil de dos envolvidos em anexo;
+07. Foram feitas as pesquisas no Sistema PROCED e BNMP, porém não encontrou mandado de prisão em
+nome do autuado;
+08. Vítima requereu Medidas Protetivas de Urgência, bem como preencheu o Formulário de Risco;
+09. Em observância ao artigo 12, inciso VI-A, da Lei nº. 11.340/2006, foi feita pesquisa na plataforma
+SINESP/INFOSEG e NÃO há registro de arma de fogo em nome de JOÃO MARCOS SILVA MUNIZ;
+10. O autuado não informou se possui advogado.
+11. A prisão do AUTOR foi comunicada a sua filha, , presencialmente, nesta Especializada;
+12. Existem ocorrências anteriores envolvendo as partes: OC.2660/23 da DEAM II;
+13. Em consonância com a Súmula Vinculante nº. 11, considerando a garantia da ordem dos trabalhos
+Impresso Domingo, 31/5/2026 às 22:16                          www.pcdf.df.gov.br Brasília - Patrimônio Cultural da Humanidade
+Página: 3/4
+
+[PAGINA 4]
+GOVERNO DO DISTRITO FEDERAL
+POLÍCIA CIVIL DO DISTRITO FEDERAL
+COMUNICAÇÃO DE OCORRÊNCIA POLICIAL
+DELEGACIA ESPECIAL DE ATENDIMENTO A MULHER II
+QNM 02, AE, Conjunto G/H -Ceilândia/DF - CEILÂNDIA/DF - CEP:72.210-020 Email:
+deam2-saa@pcdf.df.gov.br
+Ocorrência Nº:    2.187/2026-0 Protocolo Nº: 2075048/2026
+realizados, a preservação da segurança dos cidadãos atendidos nas dependências desta Delegacia e dos
+policiais em atividade, manutenção da integridade física do próprio autuado, foi necessário fazer o uso de
+algemas até a conclusão das providências afetas ao procedimento em epígrafe.
+14. Foi entregue o "Kit lanche" e água para o preso vulnerável; 
+15. Após finalizado o procedimento, o agressor foi encaminhado ao IML para ECD ad cautelam, após o que foi
+encaminhado à DCCP (carceragem), onde está à disposição do Poder Judiciário para apresentação em
+audiência de custódia.
+16. A vítima foi encaminhada ao IML por apresentar lesão aparente; 
+17. A vítima não manifestou o desejo de ser incluída no Programa Via Flor;
+18. A vítima não desejou receber atendimento multidisciplinar junto ao NUIAM/DEAM II.
+ 
+AUTENTICAÇÃO 
+Agente: 078.400-1 - RENATO CAMARGO BIZERRA
+Escrivão: 236.582-0 - DAVID VIEIRA DE BARROS
+Delegado Chefe: 076.465-5 - SIMONE FERREIRA DE ALENCAR
+Delegado de Plantão: 057.420-1 - BRENO DA MATA TAVARES
+ 
+DESPACHO 
+ 1 - JUNTE-SE AO AUTO DE PRISÃO EM FLAGRANTE 
+2 - PEDIDO DE MEDIDAS PROTETIVAS ENCAMINHADAS AO JUDICIÁRIO 
+ 
+* * *  N Ã O   H O M O L O G A D A  * * *
+ 
+Fica a vítima cientificada de que será intimada a comparecer à Delegacia para dar entrada com o TERMO DE
+REQUERIMENTO contra o autor e apresentar os meios de prova à autoridade policial. E, que conforme o ART.
+5º Inciso II § 5º do CPP, a vítima deve constituir um advogado ou procurar a Defensoria Pública, no prazo de
+até 06 meses corridos a partir da data que tomar conhecimento da autoria, para ingressar em juízo com
+queixa-crime contra o autor do fato, sob pena de perder o seu direito à ação.
+ 
+Fica a vítima cientificada de que será intimada a comparecer à Delegacia para dar entrada com o TERMO DE
+REPRESENTAÇÃO contra o autor e apresentar os meios de prova à autoridade policial.
+Para autenticar este documento,  leia o QrCode ou informe a chave de acesso
+no site: https://valdoc.pcdf.df.gov.br
+3E52 3404 1B86 BD33 75DF 2713 0C78 0062 
+Sua opinião é importante para a melhoria contínua dos nossos serviços.
+AVALIE NOSSOS SERVIÇOS!
+Aponte a câmera do seu celular para o QR CODE e responda um breve questionário.
+Impresso Domingo, 31/5/2026 às 22:16                          www.pcdf.df.gov.br Brasília - Patrimônio Cultural da Humanidade
+Página: 4/4
+
+[DEPOIMENTOS / OITIVAS]
+Olá, além das brasileiras, é uma produção pensada, sobretudo, para o público infantil.
+É uma obra de iniciação artística, como Baleguaíra, orquestra sinfônica do Paraná,
+além de outros artistas convidados.
+A partir de um desejo de celebrar o bicentenário da independência e o centenário da semana de 22,
+resolvemos juntar as duas coisas numa montagem com espírito verdadeiramente antropofágico.
+Não apenas temos o folclore brasileiro com seus personagens fantásticos,
+mas usamos as obras de anita malfate como inspiração para ambientação.
+Tudo isso embalado por uma trilha original da Alexandre Guerra, que será executada ao vivo pela orquestra.
+Algo raro, muito valioso, e está imperdível.
+Vem a conferir.
+
+[ANTECEDENTES]
+
+
+[ANEXOS RELEVANTES]
+Campo preparado para anexos futuros.
+
+[OBSERVACOES DO USUARIO]

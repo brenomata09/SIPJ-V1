@@ -1,0 +1,20 @@
+[DESPACHO DE INDICIAMENTO - SIMULACAO]
+
+Funcionalidade reservada para integracao futura de IA e modelos juridico-policiais.
+
+Texto-base utilizado como fonte:
+
+[OCORRENCIA]
+Texto da ocorrencia
+
+[DEPOIMENTOS / OITIVAS]
+Texto da oitiva
+
+[ANTECEDENTES]
+Texto dos antecedentes
+
+[ANEXOS RELEVANTES]
+Campo preparado para anexos futuros.
+
+[OBSERVACOES DO USUARIO]
+Observacoes
